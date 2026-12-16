@@ -1,6 +1,6 @@
 # logo
 
-**Live: [invinite.tech](https://invinite.tech)**
+**▶ [Live demo](https://invinite.tech)**
 
 An animated **frozen ASCII** rendering of the invinite gear mark, drawn on a
 `<canvas>`: the gear frosts in from the blade tips, a blue ice highlight rotates
@@ -33,9 +33,8 @@ Formatting and linting use the shared
 
 ## Build
 
-`npm run build` bundles and minifies the modules and inlines the JS/CSS **and**
-the `wow.mp3` into a single self-contained `dist/index.html` (via
-`vite-plugin-singlefile`); the favicons + manifest are emitted alongside it.
+`yarn build` bundles the modules, the CSS and `wow.mp3` into a single
+`dist/index.html`, with the favicons and the manifest beside it.
 
 ```sh
 yarn build
@@ -59,9 +58,6 @@ publishes the image to **GitHub Container Registry** on `main` and tags:
 ```sh
 docker pull ghcr.io/eetu/logo:latest
 ```
-
-> First publish only: make the package public once in the repo's
-> Packages → package settings (ghcr packages default to private).
 
 ### Optional analytics
 
