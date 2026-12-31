@@ -15,9 +15,9 @@
   },
   "devDependencies": {
     "@anarkisti/biome-config": "^1.1.1",
-    "@biomejs/biome": "^2.6.11",
+    "@biomejs/biome": "^2.6.12",
     "typescript": "^6.0.3",
-    "vite": "^8.4.4",
+    "vite": "^8.4.6",
     "vite-plugin-singlefile": "^2.3.4"
   }
 }
